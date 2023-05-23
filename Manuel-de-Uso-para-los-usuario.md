@@ -1,1 +1,55 @@
-Bienvenido al Proyecto Integrador !
+¡Bienvenido al Codies!
+
+Codies se considera una aplicación para gestionar proyectos integradores en Java realizado por Mario Robles Padua, Guoanqi Yin y David Rojo Villalba. 
+
+Codies está formado por dos partes: Ventana para profesores y para alumnos. El usuario tiene que introducir su nombre de usuario y la contraseña. 
+Para entrar podría utilizar lo siguiente: 
+
+Para los profesores: 
+usuario: admin 
+contraseña: 1234
+
+Para los alumnos: 
+usuario: juanito
+contraseña: 3456
+
+![image](https://github.com/ddrojovillalba/ProyectoIntegrador/assets/118363138/75dda7c8-f827-403b-a935-f40a67081aff)
+
+La pestaña para los profesores 
+![image](https://github.com/ddrojovillalba/ProyectoIntegrador/assets/118363138/abf5c5af-06c6-4411-957d-1ef39a77de57)
+
+La pestaña para los alumnos
+![image](https://github.com/ddrojovillalba/ProyectoIntegrador/assets/118363138/6298f2ec-5c5a-49d4-885b-61de53731752)
+
+*¿Por qué hay dos pestañas y que diferencia hay? La respuesta hacia esa pregunta es que los alumnos solo podría editar y realizar consultar, mientras los profesores podría dar de alta, editar y realizar consultas. 
+
+Manual de uso para los Alumnos: 
+
+Buenas, Alumn@. 
+¡Bienvenido al Codies! Lo siguiente le presentamos el manual de uso para ti.
+
+Esta sería su pestaña principal, una vez introducida su usuario y contraseña. 
+
+![image](https://github.com/ddrojovillalba/ProyectoIntegrador/assets/118363138/cf35b034-9bd2-45ec-8a78-2aed1c0f4abe)
+
+En la barra de menú, podemos ver los siguientes apartados: 
+- Proyecto: donde Alumn@ podría consultar su proyecto. 
+- Alumnos: donde Alumn@ podría consultar sus datos escolares.
+- Areas: donde Alumn@ podría realizar consultar sobre su ciclo que estudia.
+- Ayuda: en caso de que necesita, la ayuda llegar en su momento.
+ 
+![image](https://github.com/ddrojovillalba/ProyectoIntegrador/assets/118363138/67c7ee47-0e79-4dd6-bb75-aace8ec59522)
+
+¡Muy importante! Para realizar cerrar el programa, tienes que pulsar el botón salir. 
+
+Para ver los proyectos, podemos pulsar el botón donde pone 'Proyectos'. 
+
+![image](https://github.com/ddrojovillalba/ProyectoIntegrador/assets/118363138/effbe560-3b9c-4106-b911-0c3804370716)
+
+En esta pestaña, Alumn@ podría realizar consulta del proyecto que está realizando (Solo puede ver el proyecto que participan). Alumn@ podría realizar modificaciones en los proyectos, donde solo tiene que dar el botón 'editar'. Una vez realizado las modificaciones, tiene que dar el botón 'actualizar'
+
+![image](https://github.com/ddrojovillalba/ProyectoIntegrador/assets/118363138/58e66881-073e-4cf8-aba9-6b777ee69c18)
+
+
+
+
