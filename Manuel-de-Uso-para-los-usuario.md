@@ -89,4 +89,10 @@ El profesor tiene dos opciones: Dar de alta y editar consultar
 
 ![image](https://github.com/ddrojovillalba/ProyectoIntegrador/assets/118363138/f09b3f8d-8709-4465-9c70-3418eea61d61)
 
+Damos el botón de 'consultar/editar', para ver los proyectos (pinchar 'buscar' sale los proyectos creados), para consultar informaciones solo tenemos que pinchar el proyecto que quiere ver y pinchar 'ver detalle'. 
+
 ![image](https://github.com/ddrojovillalba/ProyectoIntegrador/assets/118363138/392f9d66-b148-49eb-91cd-214feb61f920)
+![image](https://github.com/ddrojovillalba/ProyectoIntegrador/assets/118363138/58e2effa-f0d2-4664-bbf5-6cb384bc0602)
+
+Al igual que los alumnos, podemos añadir o quitar componentes de grupo. 
+
