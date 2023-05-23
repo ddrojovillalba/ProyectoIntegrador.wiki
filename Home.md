@@ -23,3 +23,6 @@ La pestaña para los alumnos
 ![image](https://github.com/ddrojovillalba/ProyectoIntegrador/assets/118363138/6298f2ec-5c5a-49d4-885b-61de53731752)
 
 *¿Por qué hay dos pestañas y que diferencia hay? La respuesta hacia esa pregunta es que los alumnos solo podría editar y realizar consultar, mientras los profesores podría dar de alta, editar y realizar consultas. 
+
+*Diario 
+[Diario (1).docx](https://github.com/ddrojovillalba/ProyectoIntegrador/files/11548813/Diario.1.docx)
