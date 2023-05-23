@@ -50,6 +50,19 @@ En esta pestaña, Alumn@ podría realizar consulta del proyecto que está realiz
 
 ![image](https://github.com/ddrojovillalba/ProyectoIntegrador/assets/118363138/58e66881-073e-4cf8-aba9-6b777ee69c18)
 
+Se admite añadir y quitar componentes de grupo, en caso cuando falta o entra nuevos alumnos. 
+
+Para ver los datos de Alumn@, podemos pulsar el botón donde pone 'Alumnos'. 
+
+![image](https://github.com/ddrojovillalba/ProyectoIntegrador/assets/118363138/e2b3b6b9-8b97-4fbe-b1bc-b62ff2cbefc0)
+
+Donde sale sus informaciones. Lo más posible preguntas por qué aparece el botón 'editar', porque es para los profesores, los alumnos podría verlo pero no tocarlo. 
+
+Para ver los datos de ciclo que está cursando, podemos pulsar el botón donde pone 'Areas'. 
+
+Elegir la opción de su ciclo y tendrá su información.
+
+![image](https://github.com/ddrojovillalba/ProyectoIntegrador/assets/118363138/f717b504-93c7-47e6-a9a0-d04bc9163366)
 
 
 
