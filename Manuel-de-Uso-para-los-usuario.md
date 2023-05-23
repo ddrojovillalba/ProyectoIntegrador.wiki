@@ -64,5 +64,29 @@ Elegir la opción de su ciclo y tendrá su información.
 
 ![image](https://github.com/ddrojovillalba/ProyectoIntegrador/assets/118363138/f717b504-93c7-47e6-a9a0-d04bc9163366)
 
+Manual de uso para los Profesores: 
 
+Buenas, Profesor/a. 
+¡Bienvenido al Codies! Lo siguiente le presentamos el manual de uso para ti. 
 
+Esta sería su pestaña principal, una vez introducida su usuario y contraseña. 
+
+![image](https://github.com/ddrojovillalba/ProyectoIntegrador/assets/118363138/062e95df-3e2b-4255-b7d1-ff415c3c543c)
+
+En la barra de menú, podemos ver los siguientes apartados: 
+- Proyecto: donde Profesor/a podría consultar su proyecto. 
+- Alumnos: donde Profesor/a podría consultar sus datos escolares.
+- Areas: donde Profesor/a podría realizar consultar sobre su ciclo que estudia.
+- Ayuda: en caso de que necesita, la ayuda llegar en su momento.
+ 
+![image](https://github.com/ddrojovillalba/ProyectoIntegrador/assets/118363138/7dc473f2-5b67-49d8-9a7a-751d71eeb66e)
+
+¡Muy importante! Para realizar cerrar el programa, tienes que pulsar el botón salir. 
+
+Para ver los proyectos, podemos pulsar el botón donde pone 'Proyectos'. 
+
+El profesor tiene dos opciones: Dar de alta y editar consultar 
+
+![image](https://github.com/ddrojovillalba/ProyectoIntegrador/assets/118363138/f09b3f8d-8709-4465-9c70-3418eea61d61)
+
+![image](https://github.com/ddrojovillalba/ProyectoIntegrador/assets/118363138/392f9d66-b148-49eb-91cd-214feb61f920)
