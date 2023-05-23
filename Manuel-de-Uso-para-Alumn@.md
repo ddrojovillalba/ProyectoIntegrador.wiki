@@ -1,0 +1,40 @@
+Manual de uso para los Alumnos: 
+
+Buenas, Alumn@. 
+¡Bienvenido al Codies! Lo siguiente le presentamos el manual de uso para ti.
+
+Esta sería su pestaña principal, una vez introducida su usuario y contraseña. 
+
+![image](https://github.com/ddrojovillalba/ProyectoIntegrador/assets/118363138/cf35b034-9bd2-45ec-8a78-2aed1c0f4abe)
+
+En la barra de menú, podemos ver los siguientes apartados: 
+- Proyecto: donde Alumn@ podría consultar su proyecto. 
+- Alumnos: donde Alumn@ podría consultar sus datos escolares.
+- Areas: donde Alumn@ podría realizar consultar sobre su ciclo que estudia.
+- Ayuda: en caso de que necesita, la ayuda llegar en su momento.
+ 
+![image](https://github.com/ddrojovillalba/ProyectoIntegrador/assets/118363138/67c7ee47-0e79-4dd6-bb75-aace8ec59522)
+
+¡Muy importante! Para realizar cerrar el programa, tienes que pulsar el botón salir. 
+
+Para ver los proyectos, podemos pulsar el botón donde pone 'Proyectos'. 
+
+![image](https://github.com/ddrojovillalba/ProyectoIntegrador/assets/118363138/effbe560-3b9c-4106-b911-0c3804370716)
+
+En esta pestaña, Alumn@ podría realizar consulta del proyecto que está realizando (Solo puede ver el proyecto que participan). Alumn@ podría realizar modificaciones en los proyectos, donde solo tiene que dar el botón 'editar'. Una vez realizado las modificaciones, tiene que dar el botón 'actualizar'
+
+![image](https://github.com/ddrojovillalba/ProyectoIntegrador/assets/118363138/58e66881-073e-4cf8-aba9-6b777ee69c18)
+
+Se admite añadir y quitar componentes de grupo, en caso cuando falta o entra nuevos alumnos. 
+
+Para ver los datos de Alumn@, podemos pulsar el botón donde pone 'Alumnos'. 
+
+![image](https://github.com/ddrojovillalba/ProyectoIntegrador/assets/118363138/e2b3b6b9-8b97-4fbe-b1bc-b62ff2cbefc0)
+
+Donde sale sus informaciones. Lo más posible preguntas por qué aparece el botón 'editar', porque es para los profesores, los alumnos podría verlo pero no tocarlo. 
+
+Para ver los datos de ciclo que está cursando, podemos pulsar el botón donde pone 'Areas'. 
+
+Elegir la opción de su ciclo y tendrá su información.
+
+![image](https://github.com/ddrojovillalba/ProyectoIntegrador/assets/118363138/f717b504-93c7-47e6-a9a0-d04bc9163366)
